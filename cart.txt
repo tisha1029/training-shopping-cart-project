@@ -1,0 +1,4 @@
+1,Laptop,50000.0,2
+2,Mouse,700.0,1
+5,Headphones,2500,2
+10,Smartphone,25000,1
